@@ -55,9 +55,20 @@ This project sets out to create an easy to use, beautiful, connect four game tha
     [Specify any hardware requirements, such as servers, networking equipment, or specific devices.]
 
 ### Software
-- Python
+Python 3.12.x
+#### Libraries
+- Sockets
+  Networking package from the standard library
+- Unittest
+  Unit testing package from the standard library
+- Textual
+  Python library designed for building nice TUI's
+
+#### Tooling
 - UV
+  An awesome python project and dependency manager
 - Ruff
+  A fast tool for python formatting and checking
 
 ### Assumptions
 
