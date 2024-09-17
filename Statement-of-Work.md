@@ -23,6 +23,7 @@ This project sets out to create an easy to use, beautiful, connect four game tha
 - Efficient
 - Unit tested
 - Graceful error handling
+- Following best practices for python development
 
 ### Exclusions
 - No user accounts
@@ -52,27 +53,34 @@ This project sets out to create an easy to use, beautiful, connect four game tha
 
 ## Technical Requirements
 ### Hardware
-    [Specify any hardware requirements, such as servers, networking equipment, or specific devices.]
+- This program is designed to be ran on a Linux machine, though it may be cross compatible
+- A connection between the client and server is required
+- The computer running the program must have a modern terminal installed
 
 ### Software
 Python 3.12.x
+
 #### Libraries
 - Sockets
   Networking package from the standard library
 - Unittest
   Unit testing package from the standard library
-- Textual
+- [Textual](https://github.com/textualize/textual/)
   Python library designed for building nice TUI's
 
 #### Tooling
-- UV
+- [UV](https://docs.astral.sh/uv/)
   An awesome python project and dependency manager
-- Ruff
+- [Ruff](https://docs.astral.sh/ruff/)
   A fast tool for python formatting and checking
+- Github Actions
+  Automatically run tests to check code before committing to main
+- [pre-commit](https://pre-commit.com/)
+  Automatically fix code formatting before commiting
 
 ### Assumptions
-
-    [State any assumptions that are being made about the project, such as network connectivity or availability of resources.]
+- The user has a computer capable of running the client
+- The server is hosted somewhere the client can connect
 
 ***
 
@@ -80,7 +88,7 @@ Python 3.12.x
 Because I am working by myself I will be the project manager, developer, and tester.
 
 ## Communication Plan
-I will use Github to keep track of tasks and to ensure I am staying on task.
+I will use Github Projects to keep track of tasks and to ensure I am staying on task.
 
 ***
 
