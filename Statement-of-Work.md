@@ -2,25 +2,53 @@
 ## Team
 - Davis Schenkenberger
 
+***
+
 ## Objectives
 This project sets out to create an easy to use, beautiful, connect four game that uses the terminal to allow two players to compete against each other.
 
+***
+
 ## Scope
-## Inclusions
-    [List the specific tasks, features, or components that will be included in the project.]
+### Inclusions
+#### Game
+- Client & Server
+- Beautiful, easy to use text interface
+- Multiplayer, with server support for multiple on-going matches
+- Simple match making
 
-## Exclusions
-    [List any tasks, features, or components that will not be included in the project.]
+#### Code Quality
+- Object Oriented
+- Readable, PEP8 compatible code
+- Efficient
+- Unit tested
+- Graceful error handling
 
-## Deliverables
-    [List the expected outputs or deliverables from the project, such as a working Python script, documentation, or presentations.]
+### Exclusions
+- No user accounts
+- No tracking of game play statistics
+- No focus on security
+
+### Deliverables
+- Well written wiki & `README.md` to serve as documentation and instructions for use
+- Repository with code that works
+-
+
+***
 
 ## Timeline
 ### Key Milestones
-    [Outline the major milestones or checkpoints throughout the project, with estimated completion dates.]
+1. Sprint 0: Form teams, Setup Tools, Submit SOW 
+1. Sprint 1: Socket Programming, TCP Client Server (Sept 22-Oct 06)
+1. Sprint 2:  Develop Game Message Protocol, Manage Client connections (Oct 06-Oct 20)
+1. Sprint 3:  Multi-player functionality, Synchronize state across clients. (Oct 20-Nov 03)
+1. Sprint 4:  Game play, Game State (Nov 03-Nov 17)
+1. Sprint 5: Implement Error Handling and Testing (Nov 17-Dec 6)
 
-### Task Breakdown:
+### Task Breakdown
     [Create a detailed breakdown of tasks, assigning estimated hours or days to each.]
+
+***
 
 ## Technical Requirements
 ### Hardware
@@ -35,10 +63,14 @@ This project sets out to create an easy to use, beautiful, connect four game tha
 
     [State any assumptions that are being made about the project, such as network connectivity or availability of resources.]
 
+***
+
 ## Roles and Responsibilities
 Because I am working by myself I will be the project manager, developer, and tester.
 
 ## Communication Plan
 I will use Github to keep track of tasks and to ensure I am staying on task.
+
+***
 
 ## Additional Notes
