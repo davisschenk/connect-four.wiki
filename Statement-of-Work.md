@@ -47,7 +47,15 @@ This project sets out to create an easy to use, beautiful, connect four game tha
 1. Sprint 5: Implement Error Handling and Testing (Nov 17-Dec 6)
 
 ### Task Breakdown
-    [Create a detailed breakdown of tasks, assigning estimated hours or days to each.]
+- Create TCP client server - 1hr
+- Create Game Protocol - 3hr
+- Create Game GUI - 4hr
+- Implement Game play - 4hr
+- Implement tests - 2 hr
+- Implement server - 2hr
+- Implement game sessions - 3hr
+- Implement unit tests - 2hr
+- Setup tooling / CI - 1hr
 
 ***
 
